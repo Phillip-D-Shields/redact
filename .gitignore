@@ -1,1 +1,5 @@
 /.DS_Store
+dist/
+.redact_temp/
+.license_ok
+license.key
