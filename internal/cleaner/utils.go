@@ -4,6 +4,7 @@ import (
 	"crypto/rand"
 	"encoding/hex"
 	"os"
+	"os/exec"
 	"path/filepath"
 	"time"
 )
@@ -73,4 +74,9 @@ func padFileToStandardSize(path string) error {
 
 	_, err = f.Write(junk)
 	return err
+}
+
+func commandExists(cmd string) bool {
+	_, err := exec.LookPath(cmd)
+	return err == nil
 }
