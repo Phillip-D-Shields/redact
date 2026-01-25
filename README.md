@@ -60,8 +60,8 @@ For videos, the `--nuke` flag can be used to aggressively scrub metadata using `
 
 > WHAT DOES THIS DO? It uses `exiftool` to remove all possible metadata from the video, including embedded thumbnails and other non-essential data. This is a more thorough cleaning process than the default video scrub.
 
-### 4. Watch Mode (Pro Only) ⚡Turn any folder into a "Magic Privacy Laundromat
-> Watch mode does require a single quick internet connection to verify the Pro license key, after a successful check a token is created locally and the binary will no longer need any internet access.
+### 4. COMING SOON - Watch Mode (Pro Only) ⚡Turn any folder into a "Magic Privacy Laundromat"
+> Watch mode does require a single quick internet connection to verify the Pro license key the first time you use the `watch` command. After a successful check, a token is created locally and the binary will no longer need any internet access.
 ```bash
 # Monitor your 'Downloads' or 'Dropbox' folder
 ./redact watch ./my_inbox
