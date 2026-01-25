@@ -29,9 +29,9 @@ scrubbed, and the clean version will be saved to a '_clean' subfolder.`,
 			fmt.Println("--------------------------------------------------")
 			fmt.Println("🔒 ACCESS DENIED: Watch Mode is a Pro Feature")
 			fmt.Println("--------------------------------------------------")
-			fmt.Println("Automate your privacy for just $25")
-			fmt.Println("To unlock, buy a key at: https://your-site.com")
-			fmt.Println("And place 'license.key' in this folder.")
+			fmt.Println("Automate Redact for just $25")
+			fmt.Println("To unlock, buy a key at: COMING SOON")
+			fmt.Println("Currently working on the licensing process.")
 			fmt.Println("--------------------------------------------------")
 			os.Exit(1)
 		}

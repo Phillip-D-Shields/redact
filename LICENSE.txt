@@ -1,0 +1,29 @@
+END USER LICENSE AGREEMENT (EULA) for REDACT
+
+1. GRANT OF LICENSE
+Redact Privacy ("The Author") grants you a revocable, non-exclusive, non-transferable, limited license to download, install, and use the Application strictly in accordance with the terms of this Agreement.
+
+2. RESTRICTIONS
+You agree not to, and you will not permit others to:
+   a) License, sell, rent, lease, assign, distribute, transmit, host, outsource, disclose, or otherwise make the Application available to any third party.
+   b) Modify, make derivative works of, disassemble, decrypt, reverse compile, or reverse engineer any part of the Application (including the license verification mechanism).
+   c) Remove, alter, or obscure any proprietary notice (including any copyright notice) of The Author.
+
+3. PRO VERSION & PAYMENTS
+The "Pro" features (Watch Mode) require a valid license key purchased from our authorized reseller (LemonSqueezy). You agree not to distribute, share, or publish your license key. The Author reserves the right to deactivate license keys that are leaked or used suspiciously (e.g., activated on >5 devices).
+
+4. PRIVACY & DATA
+Redact is designed as a local-first application. 
+   a) No Telemetry: The Application does not collect, store, or transmit your personal data or file contents to The Author or any third-party servers, with the exception of the License Validation check described below.
+   b) License Validation: In Pro mode, the Application contacts LemonSqueezy APIs solely to validate your purchase status. No file data is sent during this process.
+
+5. NO WARRANTY (IMPORTANT)
+THE APPLICATION IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. 
+The Author does not warrant that the Application will meet your requirements or that the operation of the Application will be uninterrupted or error-free. 
+IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY (INCLUDING DATA LOSS OR CORRUPTION) ARISING FROM THE USE OF THIS SOFTWARE. 
+Use this tool at your own risk. Always keep backups of your original files.
+
+6. COPYRIGHT
+The Application, including all code, graphics, and documentation, is owned by Redact Privacy and is protected by international copyright laws.
+
+Copyright (c) 2026 Redact Privacy. All rights reserved.
