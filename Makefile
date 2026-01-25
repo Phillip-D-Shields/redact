@@ -1,7 +1,7 @@
 # Variables
 APP_NAME := redact
 DIST_DIR := dist
-README := README.md
+README := README.md LICENSE.txt
 
 # Phony targets
 .PHONY: all clean windows-all macos-all linux

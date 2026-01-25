@@ -89,4 +89,19 @@ While Redact aggressively removes standard metadata, it does not guarantee prote
 **Do not use this tool to destroy evidence if you are under a legal preservation order.**
 
 ---
+
+## 📜 License
+
+Redact is **proprietary commercial software**.
+
+* **Community Edition:** You are free to use the manual scrubbing features (`scrub`) for personal or commercial purposes at no cost.
+* **Pro Edition:** Automation features (`watch`) require a valid license key purchased from Redact Privacy.
+
+**Restrictions:**
+You may not reverse engineer, decompile, disassemble, or create derivative works from this software. Redact is not open source.
+
+For full legal terms, please refer to the `LICENSE.txt` file included in your download.
+
+---
+
 © 2026 Redact Privacy.
