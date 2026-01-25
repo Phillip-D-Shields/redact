@@ -16,6 +16,7 @@ import (
 var inputFile string
 var outputDir string
 var pad bool
+var nuke bool
 
 // scrubCmd represents the scrub command
 var scrubCmd = &cobra.Command{
@@ -60,9 +61,14 @@ and removes EXIF data, author tags, and hidden metadata.`,
 			fmt.Println("[*] Routing to PDF Scrubber...")
 			cleanPath, err = cleaner.CleanPDF(inputFile, outputDir, pad)
 
+		case "video/mp4", "video/quicktime", "video/x-msvideo", "video/x-matroska":
+			fmt.Println("[*] Routing to Video Scrubber...")
+			cleanPath, err = cleaner.CleanVideo(inputFile, outputDir, pad, nuke)
+
+
 		default:
 			fmt.Printf("[!] Error: Unsupported file type '%s'.\n", fileType)
-			fmt.Println("    Only JPG, PNG, and PDF are currently supported.")
+			fmt.Println("    Only JPG, PNG, PDF and common video formats are currently supported.")
 			return
 		}
 
@@ -104,6 +110,7 @@ func init() {
 	scrubCmd.Flags().StringVarP(&inputFile, "input", "i", "", "Path to the input file (required)")
 	scrubCmd.Flags().StringVarP(&outputDir, "output", "o", "", "Directory to save the cleaned file")
 	scrubCmd.Flags().BoolVarP(&pad, "pad", "p", false, "Pad file size to obfuscate it from ISP analysis")
+	scrubCmd.Flags().BoolVar(&nuke, "nuke", false, "Aggressively scrub video metadata using exiftool")
 
 	// mark input as required
 	scrubCmd.MarkFlagRequired("input")
