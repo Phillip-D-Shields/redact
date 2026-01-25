@@ -18,7 +18,7 @@ Redact is a single binary. No Python, Node.js, or dependencies required.
 
 1.  Download the latest release for your OS (Windows/Mac/Linux).
 2.  Unzip the folder.
-3.  Run `redact` (or `redact.exe`) from your terminal.
+3.  Create a directory and place the binary within and then use it via cli.
 
 ---
 
@@ -33,6 +33,9 @@ Clean files one by one. Perfect for occasional use.
 
 # Clean a sensitive PDF
 ./redact scrub -i confidential.pdf
+
+# Clean a video and remove metadata
+./redact scrub -i video.mp4
 ```
 > ### Output: A sanitized file will be created in the ./clean folder with a randomized filename and timestamp (e.g., clean/safe_a9f1b.pdf).
 
@@ -47,7 +50,18 @@ Prevent Traffic Analysis by ISPs or firewalls.
 
 > WHY? Obfuscates the exact file size, making it impossible for network snoopers to fingerprint the file based on packet size.
 
-### 2. Watch Mode (Pro Only) ⚡Turn any folder into a "Magic Privacy Laundromat
+### 3. Aggressive Video Scrubbing (Free) 🕵️
+For videos, the `--nuke` flag can be used to aggressively scrub metadata using `exiftool`.
+
+```bash
+# Aggressively scrub video metadata
+./redact scrub -i video.mp4 --nuke
+```
+
+> WHAT DOES THIS DO? It uses `exiftool` to remove all possible metadata from the video, including embedded thumbnails and other non-essential data. This is a more thorough cleaning process than the default video scrub.
+
+### 4. Watch Mode (Pro Only) ⚡Turn any folder into a "Magic Privacy Laundromat
+> Watch mode does require a single quick internet connection to verify the Pro license key, after a successful check a token is created locally and the binary will no longer need any internet access.
 ```bash
 # Monitor your 'Downloads' or 'Dropbox' folder
 ./redact watch ./my_inbox
@@ -61,6 +75,8 @@ Prevent Traffic Analysis by ISPs or firewalls.
 | :--- | :--- | :--- |
 | **Images (JPG, PNG)** | **Re-encoding:** Decodes to raw pixels and saves as a new file. Removes EXIF, IPTC, and Thumbnails. | 🟢 High |
 | **Documents (PDF)** | **Merge/Re-structure:** Migrates pages to a fresh container. Removes Author, Creator, and XML Metadata. | 🟡 Medium |
+| **Video (MP4, MOV, AVI, MKV)** | **Re-encoding:** Re-muxes the video stream into a new container. Removes most metadata. | 🟡 Medium |
+| **Video with --nuke** | **Aggressive Scrubbing:** Uses `exiftool` to remove all possible metadata. | 🟢 High |
 
 ---
 
