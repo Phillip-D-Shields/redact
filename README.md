@@ -95,7 +95,7 @@ While Redact aggressively removes standard metadata, it does not guarantee prote
 Redact is **proprietary commercial software**.
 
 * **Community Edition:** You are free to use the manual scrubbing features (`scrub`) for personal or commercial purposes at no cost.
-* **Pro Edition:** Automation features (`watch`) require a valid license key purchased from Redact Privacy.
+* **Pro Edition:** Automation features (`watch`) require a valid license key purchased from Manifest-Software.
 
 **Restrictions:**
 You may not reverse engineer, decompile, disassemble, or create derivative works from this software. Redact is not open source.
@@ -104,5 +104,5 @@ For full legal terms, please refer to the `LICENSE.txt` file included in your do
 
 ---
 
-© 2026 Redact Privacy.
+© 2026 Redact by [Manifest-Software](https://manifest-software.co.nz).
 
