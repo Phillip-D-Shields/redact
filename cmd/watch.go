@@ -113,6 +113,13 @@ func handleFileEvent(filePath string, outputDir string) {
 		return
 	}
 
+	// video clean
+	_, err = cleaner.CleanVideo(filePath, outputDir, false, false)
+	if err == nil {
+		fmt.Println("    -> scrubbed (Video)")
+		return
+	}
+
 	fmt.Println("    -> Ignored (Unsupported type or Error)")
 }
 

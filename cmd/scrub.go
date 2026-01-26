@@ -6,6 +6,7 @@ import (
 	"os"
 	"strings"
 	"time"
+	"path/filepath"
 
 	"redact/internal/cleaner"
 
@@ -100,7 +101,25 @@ func detectFileType(path string) (string, error) {
 
 	// Use standard library to detect content type
 	contentType := http.DetectContentType(buffer)
-	return strings.Split(contentType, ";")[0], nil
+	mimeType := strings.Split(contentType, ";")[0]
+
+    // If Go can't figure it out, check the file extension
+    if mimeType == "application/octet-stream" {
+        ext := strings.ToLower(filepath.Ext(path))
+        switch ext {
+        case ".mov", ".qt":
+            return "video/quicktime", nil
+        case ".mkv":
+            return "video/x-matroska", nil
+        case ".avi":
+            return "video/x-msvideo", nil
+        case ".mp4", ".m4v":
+            return "video/mp4", nil
+        }
+    }
+
+
+    return mimeType, nil
 }
 
 func init() {
