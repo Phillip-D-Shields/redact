@@ -103,7 +103,6 @@ func detectFileType(path string) (string, error) {
 	contentType := http.DetectContentType(buffer)
 	mimeType := strings.Split(contentType, ";")[0]
 
-    // --- FIX STARTS HERE ---
     // If Go can't figure it out, check the file extension
     if mimeType == "application/octet-stream" {
         ext := strings.ToLower(filepath.Ext(path))
