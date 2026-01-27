@@ -1,3 +1,7 @@
+## Links 
+- [Official Website](https://redact.manifest-software.co.nz)
+- [Releases Page](https://github.com/Phillip-D-Shields/redact/releases)
+
 # Redact 🛡️
 
 **The Local-First Metadata Scrubber for Professionals.**
@@ -51,23 +55,23 @@ Prevent Traffic Analysis by ISPs or firewalls.
 > WHY? Obfuscates the exact file size, making it impossible for network snoopers to fingerprint the file based on packet size.
 
 ### 3. Aggressive Video Scrubbing (Free) 🕵️
-For videos, the `--nuke` flag can be used to aggressively scrub metadata using `exiftool`.
+For videos, the `--nuke` flag can be used to aggressively scrub metadata using `exiftool` and `ffmpeg`, this may require the user to download the dependencies `exiftool` and `ffmpeg` onto their machines. Check our [docs page](https://redact.manifest-software.co.nz/docs.html) for help.
 
 ```bash
 # Aggressively scrub video metadata
 ./redact scrub -i video.mp4 --nuke
 ```
 
-> WHAT DOES THIS DO? It uses `exiftool` to remove all possible metadata from the video, including embedded thumbnails and other non-essential data. This is a more thorough cleaning process than the default video scrub.
+> WHAT DOES THIS DO? It uses `exiftool` and `ffmpeg` to remove all possible metadata from the video, including embedded thumbnails and other non-essential data. This is a more thorough cleaning process than the default video scrub.
 
-### 4. COMING SOON - Watch Mode (Pro Only) ⚡Turn any folder into a "Magic Privacy Laundromat"
+### 4. Watch Mode (Pro Only) ⚡Turn any folder into a "Magic Privacy Laundromat"
 > Watch mode does require a single quick internet connection to verify the Pro license key the first time you use the `watch` command. After a successful check, a token is created locally and the binary will no longer need any internet access.
 ```bash
 # Monitor your 'Downloads' or 'Dropbox' folder
 ./redact watch ./my_inbox
 ```
 
-> ### Any file dropped into ./my_inbox is instantly detected. Metadata is stripped. Clean version appears in ./my_inbox/cleaned. Requires license.key.
+> ### Any file dropped into ./my_inbox is instantly detected. Metadata is stripped. Clean version appears in ./my_inbox/cleaned.
 
 ## 📦 Supported Formats
 
