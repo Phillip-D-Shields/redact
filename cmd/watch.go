@@ -29,9 +29,9 @@ scrubbed, and the clean version will be saved to a '_clean' subfolder.`,
 			fmt.Println("--------------------------------------------------")
 			fmt.Println("🔒 ACCESS DENIED: Watch Mode is a Pro Feature")
 			fmt.Println("--------------------------------------------------")
-			fmt.Println("Automate Redact for just $25")
-			fmt.Println("To unlock, buy a key at: COMING SOON")
-			fmt.Println("Currently working on the licensing process.")
+			fmt.Println("Lifetime Redact Pro for just $10 NZD")
+			fmt.Println("To access the watch command buy a Pro key at: ")
+			fmt.Println("https://redact.manifest-software.co.nz")
 			fmt.Println("--------------------------------------------------")
 			os.Exit(1)
 		}
